@@ -188,7 +188,7 @@ select{font:inherit;font-size:16px;min-height:44px;padding:4px 8px;border-radius
 .bulle.droite{align-self:flex-end;flex-direction:row-reverse;text-align:right}
 .qui{flex:none;width:58px;font-size:13px;font-weight:700;padding-top:12px;color:var(--gris)}
 .b-txt{border:2px solid var(--ink);border-radius:16px;padding:8px 14px;background:var(--carte)}
-.bulle.droite .b-txt{background:var(--doux)}
+.bulle.droite .b-txt{background:var(--doux);text-align:left}
 .b-txt p{margin:2px 0}
 .b-txt .fr{color:var(--gris);font-size:15px}
 .bulle .ecouter{padding:8px;margin-top:4px}
